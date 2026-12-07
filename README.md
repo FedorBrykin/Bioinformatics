@@ -106,4 +106,4 @@ pymol/
 
 Исходные модели лежат в `predictions/`. Для удобства файлы `ptm0.579_r3_default.pdb` и `selected_prediction.pdb` названы `esmfold.pdb` и `openfold.pdb`. Модели после совмещения лежат в `click/superposed/`. [Исходный архив совмещения CLICK](click/esmfold-openfold.1.tar.gz)
 
-В `click/server-page.zip` сохранена HTML-страница результата вместе с файлами для её отображения. [Скачать страницу результата](click/server-page.zip) · [Справка CLICK](https://mspc.bii.a-star.edu.sg/minhn/help.html)
+В `click/server-page.zip` сохранена HTML-страница результата вместе с файлами для её отображения. [Скачать страницу результата](click/server-page.zip)
