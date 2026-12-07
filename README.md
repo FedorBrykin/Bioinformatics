@@ -10,7 +10,7 @@
 MGLQPLEFSDCYLDSPWFRERIRAHEAELERTNKFIKELIKDGKNLIAATKSLSVAQRKFAHSLRDFKFEFIGDAVTDDERCIDASLREFSNFLKNLEEQ
 ```
 
-В обоих файлах PDB все 100 аминокислот идут в том же порядке, что и в исходной последовательности. [Последовательность в формате FASTA](sequence.fasta) · [Структура ESMFold](predictions/esmfold/esmfold.pdb) · [Структура OpenFold](predictions/openfold/openfold.pdb)
+В обоих файлах PDB все 100 аминокислот идут в том же порядке, что и в исходной последовательности. [Структура ESMFold](predictions/esmfold/esmfold.pdb) · [Структура OpenFold](predictions/openfold/openfold.pdb)
 
 ## Как получены две модели
 
