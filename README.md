@@ -1,11 +1,37 @@
-# Bioinformatics
+# Домашнее задание № 6
 
-HW1: https://github.com/FedorBrykin/Bioinformatics/tree/HW1
+## Сведения о препарате
 
-HW2: https://github.com/FedorBrykin/Bioinformatics/tree/HW2
+| Характеристика | Значение |
+|---|---|
+| Название препарата | Метформин |
+| Действующее вещество | Метформин (в лекарственных формах обычно гидрохлорид) |
+| Группа | Бигуаниды |
+| Молекулярная формула свободного основания | C₄H₁₁N₅ |
+| SMILES | `CN(C)C(=N)NC(N)=N` |
+| Мишень для докинга | 5'-AMP-activated protein kinase (AMPK) |
+| PDB ID | [5ISO](https://www.rcsb.org/structure/5ISO) |
 
-HW3: https://github.com/FedorBrykin/Bioinformatics/tree/HW3
+### Область применения
 
-HW4: https://github.com/FedorBrykin/Bioinformatics/tree/HW4
+Метформин — гипогликемический препарат, применяемый при сахарном диабете 2-го типа для контроля концентрации глюкозы в крови. Он уменьшает образование глюкозы в печени и её всасывание в кишечнике, а также повышает чувствительность тканей к инсулину и способствует периферической утилизации глюкозы.
 
-HW5: https://github.com/FedorBrykin/Bioinformatics/tree/HW5
+### Молекулярный механизм действия
+
+Метформин влияет на клеточный энергетический обмен. Одним из описанных механизмов является подавление митохондриального дыхания, вследствие чего может изменяться соотношение AMP и ATP и активироваться AMPK — киназа, регулирующая энергетический баланс клетки. При низких концентрациях также описана активация лизосомного сигнального пути AMPK через белок PEN2 и V-ATPase. Эффекты метформина включают как AMPK-зависимые, так и AMPK-независимые механизмы. Итогом является, в частности, снижение выработки глюкозы печенью.
+
+
+
+
+## Результаты
+
+- [Выполненный блокнот Google Colab](5ISO_metformin_AutoDock_Vina.ipynb).
+- [Лучшая поза метформина в формате PDB](results/metformin_1.pdb).
+- [Комплекс рецептора с лучшей позой лиганда в формате PDB](results/metformin_1_cmpx.pdb).
+- [Оценки докинга и RMSD для девяти поз](results/metformin_dockrpt.csv).
+- [Таблица взаимодействий лучшей позы PLIP](results/metformin_1_interpt.csv).
+- [Журнал AutoDock Vina](results/metformin_output.log).
+- [Исходный подготовленный рецептор](results/5ISO_prot_ABE.pdb), [рецептор PDBQT](results/5ISO_prot_ABE.pdbqt).
+- [Подготовленный лиганд SDF](results/metformin.sdf), [лиганд PDBQT](results/metformin.pdbqt).
+- [Конфигурация области поиска](results/config_file), [вывод Vina со всеми позами PDBQT](results/metformin_output.pdbqt).
+- [Полный архив оригинальных результатов Google Colab](results/5ISO_metformin_results.zip): все девять поз, комплексы и профили взаимодействий, промежуточные файлы подготовки рецептора и лигандов.
