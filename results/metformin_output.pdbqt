@@ -1,0 +1,252 @@
+MODEL 1
+REMARK VINA RESULT:    -5.031      0.000      0.000
+REMARK INTER + INTRA:          -5.031
+REMARK INTER:                  -5.031
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK SMILES [H]/N=C(/N)N/C(=N/[H])N(C)C
+REMARK SMILES IDX 10 1 9 2 11 3 6 4 7 5 5 6 3 7 4 8 2 9 8 10 1 14
+REMARK H PARENT 5 11 4 12 4 13
+REMARK Flexibility Score: inf
+ROOT
+ATOM      1  C   UNL A   1     -44.926  -0.602   4.985  1.00  0.00     0.146 C 
+ATOM      2  N   UNL A   1     -46.346  -0.909   5.102  1.00  0.00    -0.349 N 
+ATOM      3  C   UNL A   1     -47.223  -0.590   3.984  1.00  0.00     0.146 C 
+ATOM      4  C   UNL A   1     -46.875  -1.519   6.304  1.00  0.00     0.197 C 
+ATOM      5  N   UNL A   1     -46.092  -1.797   7.288  1.00  0.00    -0.269 NA
+ATOM      6  N   UNL A   1     -48.282  -1.816   6.406  1.00  0.00    -0.297 N 
+ATOM      7  C   UNL A   1     -48.990  -2.418   7.511  1.00  0.00     0.192 C 
+ATOM      8  N   UNL A   1     -48.365  -2.832   8.722  1.00  0.00    -0.370 N 
+ATOM      9  N   UNL A   1     -50.260  -2.598   7.407  1.00  0.00    -0.269 NA
+ATOM     10  H   UNL A   1     -45.080  -1.615   7.293  1.00  0.00     0.191 HD
+ATOM     11  H   UNL A   1     -48.872  -1.576   5.600  1.00  0.00     0.173 HD
+ATOM     12  H   UNL A   1     -47.367  -2.745   8.923  1.00  0.00     0.159 HD
+ATOM     13  H   UNL A   1     -48.943  -3.254   9.465  1.00  0.00     0.159 HD
+ATOM     14  H   UNL A   1     -50.786  -2.326   6.563  1.00  0.00     0.191 HD
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -4.969      1.723      4.583
+REMARK INTER + INTRA:          -4.969
+REMARK INTER:                  -4.969
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK SMILES [H]/N=C(/N)N/C(=N/[H])N(C)C
+REMARK SMILES IDX 10 1 9 2 11 3 6 4 7 5 5 6 3 7 4 8 2 9 8 10 1 14
+REMARK H PARENT 5 11 4 12 4 13
+REMARK Flexibility Score: inf
+ROOT
+ATOM      1  C   UNL A   1     -50.206  -2.838   9.698  1.00  0.00     0.146 C 
+ATOM      2  N   UNL A   1     -49.159  -3.187   8.746  1.00  0.00    -0.349 N 
+ATOM      3  C   UNL A   1     -48.322  -4.345   9.023  1.00  0.00     0.146 C 
+ATOM      4  C   UNL A   1     -48.955  -2.399   7.547  1.00  0.00     0.197 C 
+ATOM      5  N   UNL A   1     -49.699  -1.376   7.311  1.00  0.00    -0.269 NA
+ATOM      6  N   UNL A   1     -47.915  -2.756   6.615  1.00  0.00    -0.297 N 
+ATOM      7  C   UNL A   1     -47.561  -2.102   5.378  1.00  0.00     0.192 C 
+ATOM      8  N   UNL A   1     -48.229  -0.950   4.871  1.00  0.00    -0.370 N 
+ATOM      9  N   UNL A   1     -46.588  -2.578   4.683  1.00  0.00    -0.269 NA
+ATOM     10  H   UNL A   1     -50.460  -1.056   7.925  1.00  0.00     0.191 HD
+ATOM     11  H   UNL A   1     -47.341  -3.578   6.844  1.00  0.00     0.173 HD
+ATOM     12  H   UNL A   1     -49.015  -0.483   5.328  1.00  0.00     0.159 HD
+ATOM     13  H   UNL A   1     -47.914  -0.542   3.979  1.00  0.00     0.159 HD
+ATOM     14  H   UNL A   1     -46.055  -3.408   4.981  1.00  0.00     0.191 HD
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -4.956      1.538      4.147
+REMARK INTER + INTRA:          -4.956
+REMARK INTER:                  -4.956
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK SMILES [H]/N=C(/N)N/C(=N/[H])N(C)C
+REMARK SMILES IDX 10 1 9 2 11 3 6 4 7 5 5 6 3 7 4 8 2 9 8 10 1 14
+REMARK H PARENT 5 11 4 12 4 13
+REMARK Flexibility Score: inf
+ROOT
+ATOM      1  C   UNL A   1     -48.705  -4.061   9.340  1.00  0.00     0.146 C 
+ATOM      2  N   UNL A   1     -48.982  -3.097   8.283  1.00  0.00    -0.349 N 
+ATOM      3  C   UNL A   1     -50.243  -2.369   8.314  1.00  0.00     0.146 C 
+ATOM      4  C   UNL A   1     -48.023  -2.866   7.222  1.00  0.00     0.197 C 
+ATOM      5  N   UNL A   1     -46.911  -3.515   7.202  1.00  0.00    -0.269 NA
+ATOM      6  N   UNL A   1     -48.311  -1.910   6.181  1.00  0.00    -0.297 N 
+ATOM      7  C   UNL A   1     -47.489  -1.545   5.052  1.00  0.00     0.192 C 
+ATOM      8  N   UNL A   1     -46.204  -2.103   4.793  1.00  0.00    -0.370 N 
+ATOM      9  N   UNL A   1     -47.932  -0.664   4.225  1.00  0.00    -0.269 NA
+ATOM     10  H   UNL A   1     -46.632  -4.211   7.905  1.00  0.00     0.191 HD
+ATOM     11  H   UNL A   1     -49.211  -1.417   6.233  1.00  0.00     0.173 HD
+ATOM     12  H   UNL A   1     -45.745  -2.805   5.375  1.00  0.00     0.159 HD
+ATOM     13  H   UNL A   1     -45.681  -1.788   3.963  1.00  0.00     0.159 HD
+ATOM     14  H   UNL A   1     -48.851  -0.213   4.342  1.00  0.00     0.191 HD
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -4.747      9.206     10.163
+REMARK INTER + INTRA:          -4.747
+REMARK INTER:                  -4.747
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK SMILES [H]/N=C(/N)N/C(=N/[H])N(C)C
+REMARK SMILES IDX 10 1 9 2 11 3 6 4 7 5 5 6 3 7 4 8 2 9 8 10 1 14
+REMARK H PARENT 5 11 4 12 4 13
+REMARK Flexibility Score: inf
+ROOT
+ATOM      1  C   UNL A   1     -51.479 -11.134   1.189  1.00  0.00     0.146 C 
+ATOM      2  N   UNL A   1     -50.507 -10.748   2.203  1.00  0.00    -0.349 N 
+ATOM      3  C   UNL A   1     -49.225 -10.208   1.771  1.00  0.00     0.146 C 
+ATOM      4  C   UNL A   1     -50.807 -10.896   3.613  1.00  0.00     0.197 C 
+ATOM      5  N   UNL A   1     -51.943 -11.374   3.985  1.00  0.00    -0.269 NA
+ATOM      6  N   UNL A   1     -49.835 -10.510   4.604  1.00  0.00    -0.297 N 
+ATOM      7  C   UNL A   1     -49.949 -10.580   6.041  1.00  0.00     0.192 C 
+ATOM      8  N   UNL A   1     -51.103 -11.062   6.723  1.00  0.00    -0.370 N 
+ATOM      9  N   UNL A   1     -48.956 -10.187   6.760  1.00  0.00    -0.269 NA
+ATOM     10  H   UNL A   1     -52.687 -11.672   3.341  1.00  0.00     0.191 HD
+ATOM     11  H   UNL A   1     -48.940 -10.136   4.264  1.00  0.00     0.173 HD
+ATOM     12  H   UNL A   1     -51.953 -11.398   6.265  1.00  0.00     0.159 HD
+ATOM     13  H   UNL A   1     -51.105 -11.080   7.753  1.00  0.00     0.159 HD
+ATOM     14  H   UNL A   1     -48.086  -9.824   6.344  1.00  0.00     0.191 HD
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -4.697      2.346      3.440
+REMARK INTER + INTRA:          -4.697
+REMARK INTER:                  -4.697
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK SMILES [H]/N=C(/N)N/C(=N/[H])N(C)C
+REMARK SMILES IDX 10 1 9 2 11 3 6 4 7 5 5 6 3 7 4 8 2 9 8 10 1 14
+REMARK H PARENT 5 11 4 12 4 13
+REMARK Flexibility Score: inf
+ROOT
+ATOM      1  C   UNL A   1     -46.782  -3.846   8.227  1.00  0.00     0.146 C 
+ATOM      2  N   UNL A   1     -47.869  -3.136   7.564  1.00  0.00    -0.349 N 
+ATOM      3  C   UNL A   1     -47.692  -2.731   6.177  1.00  0.00     0.146 C 
+ATOM      4  C   UNL A   1     -49.100  -2.841   8.268  1.00  0.00     0.197 C 
+ATOM      5  N   UNL A   1     -49.247  -3.203   9.495  1.00  0.00    -0.269 NA
+ATOM      6  N   UNL A   1     -50.165  -2.137   7.599  1.00  0.00    -0.297 N 
+ATOM      7  C   UNL A   1     -51.453  -1.756   8.126  1.00  0.00     0.192 C 
+ATOM      8  N   UNL A   1     -51.881  -2.040   9.455  1.00  0.00    -0.370 N 
+ATOM      9  N   UNL A   1     -52.272  -1.122   7.362  1.00  0.00    -0.269 NA
+ATOM     10  H   UNL A   1     -48.535  -3.706  10.041  1.00  0.00     0.191 HD
+ATOM     11  H   UNL A   1     -50.005  -1.864   6.621  1.00  0.00     0.173 HD
+ATOM     12  H   UNL A   1     -51.325  -2.537  10.153  1.00  0.00     0.159 HD
+ATOM     13  H   UNL A   1     -52.818  -1.732   9.755  1.00  0.00     0.159 HD
+ATOM     14  H   UNL A   1     -52.038  -0.879   6.388  1.00  0.00     0.191 HD
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -4.571     12.169     12.966
+REMARK INTER + INTRA:          -4.571
+REMARK INTER:                  -4.571
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK SMILES [H]/N=C(/N)N/C(=N/[H])N(C)C
+REMARK SMILES IDX 10 1 9 2 11 3 6 4 7 5 5 6 3 7 4 8 2 9 8 10 1 14
+REMARK H PARENT 5 11 4 12 4 13
+REMARK Flexibility Score: inf
+ROOT
+ATOM      1  C   UNL A   1     -53.415 -11.995  -3.173  1.00  0.00     0.146 C 
+ATOM      2  N   UNL A   1     -53.575 -11.282  -1.913  1.00  0.00    -0.349 N 
+ATOM      3  C   UNL A   1     -54.740 -10.427  -1.738  1.00  0.00     0.146 C 
+ATOM      4  C   UNL A   1     -52.595 -11.419  -0.854  1.00  0.00     0.197 C 
+ATOM      5  N   UNL A   1     -51.567 -12.177  -1.018  1.00  0.00    -0.269 NA
+ATOM      6  N   UNL A   1     -52.765 -10.706   0.387  1.00  0.00    -0.297 N 
+ATOM      7  C   UNL A   1     -51.907 -10.715   1.547  1.00  0.00     0.192 C 
+ATOM      8  N   UNL A   1     -50.706 -11.476   1.639  1.00  0.00    -0.370 N 
+ATOM      9  N   UNL A   1     -52.236  -9.999   2.565  1.00  0.00    -0.269 NA
+ATOM     10  H   UNL A   1     -51.374 -12.717  -1.872  1.00  0.00     0.191 HD
+ATOM     11  H   UNL A   1     -53.598 -10.110   0.475  1.00  0.00     0.173 HD
+ATOM     12  H   UNL A   1     -50.342 -12.083   0.902  1.00  0.00     0.159 HD
+ATOM     13  H   UNL A   1     -50.148 -11.427   2.505  1.00  0.00     0.159 HD
+ATOM     14  H   UNL A   1     -53.089  -9.421   2.578  1.00  0.00     0.191 HD
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -4.514     12.067     12.938
+REMARK INTER + INTRA:          -4.514
+REMARK INTER:                  -4.514
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK SMILES [H]/N=C(/N)N/C(=N/[H])N(C)C
+REMARK SMILES IDX 10 1 9 2 11 3 6 4 7 5 5 6 3 7 4 8 2 9 8 10 1 14
+REMARK H PARENT 5 11 4 12 4 13
+REMARK Flexibility Score: inf
+ROOT
+ATOM      1  C   UNL A   1     -50.838 -10.178   2.489  1.00  0.00     0.146 C 
+ATOM      2  N   UNL A   1     -50.802 -10.781   1.162  1.00  0.00    -0.349 N 
+ATOM      3  C   UNL A   1     -49.507 -11.074   0.565  1.00  0.00     0.146 C 
+ATOM      4  C   UNL A   1     -52.027 -11.084   0.452  1.00  0.00     0.197 C 
+ATOM      5  N   UNL A   1     -53.168 -10.820   0.988  1.00  0.00    -0.269 NA
+ATOM      6  N   UNL A   1     -51.976 -11.679  -0.860  1.00  0.00    -0.297 N 
+ATOM      7  C   UNL A   1     -53.077 -12.051  -1.716  1.00  0.00     0.192 C 
+ATOM      8  N   UNL A   1     -54.447 -11.878  -1.366  1.00  0.00    -0.370 N 
+ATOM      9  N   UNL A   1     -52.819 -12.571  -2.864  1.00  0.00    -0.269 NA
+ATOM     10  H   UNL A   1     -53.289 -10.396   1.917  1.00  0.00     0.191 HD
+ATOM     11  H   UNL A   1     -51.045 -11.870  -1.252  1.00  0.00     0.173 HD
+ATOM     12  H   UNL A   1     -54.778 -11.481  -0.484  1.00  0.00     0.159 HD
+ATOM     13  H   UNL A   1     -55.175 -12.171  -2.035  1.00  0.00     0.159 HD
+ATOM     14  H   UNL A   1     -51.854 -12.730  -3.192  1.00  0.00     0.191 HD
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -4.511      2.559      4.053
+REMARK INTER + INTRA:          -4.511
+REMARK INTER:                  -4.511
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK SMILES [H]/N=C(/N)N/C(=N/[H])N(C)C
+REMARK SMILES IDX 10 1 9 2 11 3 6 4 7 5 5 6 3 7 4 8 2 9 8 10 1 14
+REMARK H PARENT 5 11 4 12 4 13
+REMARK Flexibility Score: inf
+ROOT
+ATOM      1  C   UNL A   1     -44.799  -2.621  10.418  1.00  0.00     0.146 C 
+ATOM      2  N   UNL A   1     -46.121  -3.124  10.068  1.00  0.00    -0.349 N 
+ATOM      3  C   UNL A   1     -46.824  -3.964  11.027  1.00  0.00     0.146 C 
+ATOM      4  C   UNL A   1     -46.725  -2.796   8.792  1.00  0.00     0.197 C 
+ATOM      5  N   UNL A   1     -46.095  -2.053   7.950  1.00  0.00    -0.269 NA
+ATOM      6  N   UNL A   1     -48.033  -3.302   8.459  1.00  0.00    -0.297 N 
+ATOM      7  C   UNL A   1     -48.793  -3.087   7.251  1.00  0.00     0.192 C 
+ATOM      8  N   UNL A   1     -48.336  -2.296   6.157  1.00  0.00    -0.370 N 
+ATOM      9  N   UNL A   1     -49.952  -3.635   7.144  1.00  0.00    -0.269 NA
+ATOM     10  H   UNL A   1     -45.161  -1.655   8.112  1.00  0.00     0.191 HD
+ATOM     11  H   UNL A   1     -48.499  -3.894   9.158  1.00  0.00     0.173 HD
+ATOM     12  H   UNL A   1     -47.438  -1.809   6.124  1.00  0.00     0.159 HD
+ATOM     13  H   UNL A   1     -48.940  -2.192   5.329  1.00  0.00     0.159 HD
+ATOM     14  H   UNL A   1     -50.354  -4.221   7.890  1.00  0.00     0.191 HD
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -4.418      9.068      9.478
+REMARK INTER + INTRA:          -4.418
+REMARK INTER:                  -4.418
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK SMILES [H]/N=C(/N)N/C(=N/[H])N(C)C
+REMARK SMILES IDX 10 1 9 2 11 3 6 4 7 5 5 6 3 7 4 8 2 9 8 10 1 14
+REMARK H PARENT 5 11 4 12 4 13
+REMARK Flexibility Score: inf
+ROOT
+ATOM      1  C   UNL A   1     -48.237 -10.059   1.107  1.00  0.00     0.146 C 
+ATOM      2  N   UNL A   1     -49.327 -10.379   2.020  1.00  0.00    -0.349 N 
+ATOM      3  C   UNL A   1     -50.617 -10.757   1.460  1.00  0.00     0.146 C 
+ATOM      4  C   UNL A   1     -49.134 -10.323   3.455  1.00  0.00     0.197 C 
+ATOM      5  N   UNL A   1     -47.989  -9.987   3.940  1.00  0.00    -0.269 NA
+ATOM      6  N   UNL A   1     -50.222 -10.641   4.345  1.00  0.00    -0.297 N 
+ATOM      7  C   UNL A   1     -50.223 -10.643   5.788  1.00  0.00     0.192 C 
+ATOM      8  N   UNL A   1     -49.086 -10.318   6.583  1.00  0.00    -0.370 N 
+ATOM      9  N   UNL A   1     -51.308 -10.955   6.405  1.00  0.00    -0.269 NA
+ATOM     10  H   UNL A   1     -47.166  -9.745   3.373  1.00  0.00     0.191 HD
+ATOM     11  H   UNL A   1     -51.119 -10.901   3.916  1.00  0.00     0.173 HD
+ATOM     12  H   UNL A   1     -48.170 -10.058   6.212  1.00  0.00     0.159 HD
+ATOM     13  H   UNL A   1     -49.170 -10.343   7.610  1.00  0.00     0.159 HD
+ATOM     14  H   UNL A   1     -52.174 -11.203   5.903  1.00  0.00     0.191 HD
+ENDROOT
+TORSDOF 0
+ENDMDL

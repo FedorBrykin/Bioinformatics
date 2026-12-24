@@ -1,0 +1,21 @@
+REMARK SMILES [H]/N=C(/N)N/C(=N/[H])N(C)C
+REMARK SMILES IDX 10 1 9 2 11 3 6 4 7 5 5 6 3 7 4 8 2 9 8 10 1 14
+REMARK H PARENT 5 11 4 12 4 13
+REMARK Flexibility Score: inf
+ROOT
+ATOM      1  C   UNL A   1       1.025   0.078  -0.076  1.00  0.00     0.146 C 
+ATOM      2  N   UNL A   1       2.479   0.097   0.020  1.00  0.00    -0.349 N 
+ATOM      3  C   UNL A   1       3.261  -0.114  -1.190  1.00  0.00     0.146 C 
+ATOM      4  C   UNL A   1       3.135   0.322   1.292  1.00  0.00     0.197 C 
+ATOM      5  N   UNL A   1       2.435   0.507   2.357  1.00  0.00    -0.269 NA
+ATOM      6  N   UNL A   1       4.574   0.337   1.372  1.00  0.00    -0.297 N 
+ATOM      7  C   UNL A   1       5.402   0.544   2.536  1.00  0.00     0.192 C 
+ATOM      8  N   UNL A   1       4.887   0.781   3.843  1.00  0.00    -0.370 N 
+ATOM      9  N   UNL A   1       6.681   0.516   2.398  1.00  0.00    -0.269 NA
+ATOM     10  H   UNL A   1       1.407   0.510   2.383  1.00  0.00     0.191 HD
+ATOM     11  H   UNL A   1       5.094   0.182   0.499  1.00  0.00     0.173 HD
+ATOM     12  H   UNL A   1       3.894   0.829   4.079  1.00  0.00     0.159 HD
+ATOM     13  H   UNL A   1       5.547   0.919   4.623  1.00  0.00     0.159 HD
+ATOM     14  H   UNL A   1       7.132   0.351   1.486  1.00  0.00     0.191 HD
+ENDROOT
+TORSDOF 0
